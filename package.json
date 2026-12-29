@@ -1,0 +1,16 @@
+{
+  "name": "agropack-api-automation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright API tests for the AgroPack ERP backend",
+  "scripts": {
+    "test": "playwright test",
+    "test:public": "playwright test --project=public",
+    "test:auth": "playwright test --project=authenticated",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "dotenv": "^18.0.10"
+  }
+}
